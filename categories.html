@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Categories | VELOCITY</title>
+
+    <link rel="stylesheet" href="styleAjith3.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="indexAjith3.html" class="logo">
+            VELOCITY<span>.</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="indexAjith3.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="categories.html">Categories</a>
+            <a href="story.html">Our Story</a>
+            <a href="compare.html">Compare Cars</a>
+        </nav>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </header>
+
+    <!-- CATEGORIES -->
+    <main>
+
+        <section class="categories">
+
+            <div class="section-heading">
+                <p class="eyebrow">FIND YOUR PASSION</p>
+
+                <h2>EXPLORE CATEGORIES</h2>
+
+                <p>
+                    Every machine has a personality.
+                    Discover yours.
+                </p>
+            </div>
+
+            <div class="category-grid">
+
+                <!-- SUPERCARS -->
+                <a href="collection.html?category=supercar"
+                   class="category-card">
+
+                    <span>🏎️</span>
+                    <h3>Supercars</h3>
+                    <p>Speed without compromise.</p>
+
+                </a>
+
+                <!-- LUXURY -->
+                <a href="collection.html?category=luxury"
+                   class="category-card">
+
+                    <span>🚘</span>
+                    <h3>Luxury Cars</h3>
+                    <p>Elegance meets engineering.</p>
+
+                </a>
+
+                <!-- SUVs -->
+                <a href="collection.html?category=suv"
+                   class="category-card">
+
+                    <span>🚙</span>
+                    <h3>SUVs</h3>
+                    <p>Power meets versatility.</p>
+
+                </a>
+
+                <!-- ELECTRIC -->
+                <a href="collection.html?category=electric"
+                   class="category-card">
+
+                    <span>⚡</span>
+                    <h3>Electric Cars</h3>
+                    <p>The future of driving.</p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-bottom">
+            <p>© 2026 VELOCITY. All rights reserved.</p>
+
+            <p>
+                Driven by passion.
+                Defined by excellence.
+            </p>
+        </div>
+
+    </footer>
+
+    <!-- MOBILE NAVIGATION -->
+    <script>
+        const menuToggle =
+            document.getElementById("menuToggle");
+
+        const navLinks =
+            document.querySelector(".nav-links");
+
+        menuToggle.addEventListener("click", () => {
+
+            const isOpen =
+                navLinks.classList.toggle("active");
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                String(isOpen)
+            );
+        });
+    </script>
+
+</body>
+</html>

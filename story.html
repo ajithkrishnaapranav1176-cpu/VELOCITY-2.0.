@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Discover the story behind VELOCITY and its creator.">
+
+    <title>Our Story | VELOCITY</title>
+
+    <link rel="stylesheet" href="styleAjith3.css">
+
+    <style>
+        .story-container {
+            max-width: 900px;
+            margin: auto;
+            padding: 100px 8%;
+        }
+
+        .story-container h1 {
+            font-size: clamp(36px, 5vw, 65px);
+            line-height: 1.2;
+            margin-bottom: 35px;
+        }
+
+        .story-container h1 span {
+            color: #ff3b30;
+        }
+
+        .story-container h2 {
+            font-size: 28px;
+            margin-top: 45px;
+            margin-bottom: 20px;
+        }
+
+        .story-container p {
+            color: #a1a1aa;
+            font-size: 17px;
+            line-height: 1.9;
+            margin-bottom: 22px;
+        }
+
+        .story-highlight {
+            background: #151a25;
+            border-left: 4px solid #ff3b30;
+            padding: 30px;
+            margin: 45px 0;
+            border-radius: 10px;
+        }
+
+        .story-highlight p {
+            color: white;
+            font-size: 20px;
+            margin: 0;
+        }
+
+        .story-signature {
+            margin-top: 50px;
+            font-weight: bold;
+            color: #ff3b30;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="indexAjith3.html" class="logo">
+            VELOCITY<span>.</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="indexAjith3.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="categories.html">Categories</a>
+            <a href="story.html">Our Story</a>
+            <a href="compare.html">Compare Cars</a>
+        </nav>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+    </header>
+
+    <!-- OUR STORY -->
+    <main>
+
+        <section class="story-container">
+
+            <p class="eyebrow">BEHIND THE CODE</p>
+
+            <h1>
+                EVERY GREAT JOURNEY
+                BEGINS WITH
+                <span>CURIOSITY.</span>
+            </h1>
+
+            <p>
+                VELOCITY wasn't born from a lifelong
+                obsession with cars. It began with
+                something much simpler:
+                a curiosity about coding.
+            </p>
+
+            <h2>Meet the Creator</h2>
+
+            <p>
+                I'm Ajith, the creator of VELOCITY.
+                I've always been interested in exploring
+                what I could build with technology,
+                and I wanted a fun, exciting project
+                to develop my web development skills.
+            </p>
+
+            <p>
+                Cars seemed like an interesting
+                place to start.
+            </p>
+
+            <h2>From an Idea to a Website</h2>
+
+            <p>
+                What began as a simple coding experiment
+                gradually turned into a complete website
+                featuring car collections, search filters,
+                comparisons, and interactive features.
+            </p>
+
+            <p>
+                Along the way, I learned more about
+                HTML, CSS, JavaScript, problem-solving,
+                and the satisfaction of turning ideas
+                into something real.
+            </p>
+
+            <div class="story-highlight">
+                <p>
+                    "VELOCITY isn't just about cars.
+                    It's about learning, creating,
+                    and discovering what's possible
+                    through code."
+                </p>
+            </div>
+
+            <h2>The Road Ahead</h2>
+
+            <p>
+                VELOCITY is only the beginning.
+                As I continue learning, I hope to
+                introduce more features, improve
+                the experience, and expand the
+                collection with new cars.
+            </p>
+
+            <p>
+                Every update is another opportunity
+                to experiment, improve, and become
+                a better developer.
+            </p>
+
+            <div class="story-signature">
+                CREATED WITH CURIOSITY.<br>
+                BUILT WITH CODE.<br>
+                DRIVEN BY IMAGINATION.
+            </div>
+
+            <br><br>
+
+            <a href="collection.html" class="btn-primary">
+                Explore the Collection →
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-bottom">
+            <p>© 2026 VELOCITY. All rights reserved.</p>
+            <p>Designed by Ajith.</p>
+        </div>
+
+    </footer>
+
+    <!-- MOBILE NAVIGATION -->
+    <script>
+        const menuToggle =
+            document.getElementById("menuToggle");
+
+        const navLinks =
+            document.querySelector(".nav-links");
+
+        menuToggle.addEventListener("click", () => {
+
+            const isOpen =
+                navLinks.classList.toggle("active");
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                String(isOpen)
+            );
+        });
+    </script>
+
+</body>
+</html>
